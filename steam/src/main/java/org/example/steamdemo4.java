@@ -14,7 +14,7 @@ public class steamdemo4 {
         ArrayList<String> arr2 = new ArrayList<>();
         Collections.addAll(arr1,"zhansan,12","lisi,14","wangwu,15","zhaoliu,16");
         Collections.addAll(arr2,"yanghansan,12","zhanglisi,14","yangwangwu,15","lizhaoliu,16");
-        List<Actor> collect = Stream.concat(arr1.stream().filter(s -> s.startsWith("z")).limit(2)
+        /*List<Actor> collect = Stream.concat(arr1.stream().filter(s -> s.startsWith("z")).limit(2)
                 , arr2.stream().filter(s -> s.startsWith("y")).skip(1)).map(new Function<String, Actor>() {
 
             @Override
@@ -26,7 +26,9 @@ public class steamdemo4 {
                 ac.setAge(Integer.parseInt(parts[1]));
                 return ac;
             }
-        }).collect(Collectors.toList());
+        }).collect(Collectors.toList());*/
+        List<Actor> collect = Stream.concat(arr1.stream().filter(s -> s.startsWith("z")).limit(2)
+                , arr2.stream().filter(s -> s.startsWith("y")).skip(1)).map(Actor::new).collect(Collectors.toList());
 
     }
 }

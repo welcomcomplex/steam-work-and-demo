@@ -9,6 +9,15 @@ public class Actor {
     public Actor() {
     }
 
+    public Actor(String s) {
+
+
+        String[] parts = s.split(",");
+        this.setName(parts[0]);
+        this.setAge(Integer.parseInt(parts[1]));
+
+    }
+
     public Actor(String name, int age) {
         this.name = name;
         this.age = age;

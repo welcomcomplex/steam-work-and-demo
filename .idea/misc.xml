@@ -5,6 +5,9 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/steam/pom.xml" />
+        <option value="$PROJECT_DIR$/methord/pom.xml" />
+        <option value="$PROJECT_DIR$/Exceptionpra/pom.xml" />
+        <option value="$PROJECT_DIR$/Filesora/pom.xml" />
       </list>
     </option>
   </component>
