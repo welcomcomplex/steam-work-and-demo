@@ -9,6 +9,7 @@
         <module name="methord" />
         <module name="steam" />
         <module name="IOpra" />
+        <module name="IOproject" />
         <module name="Filesora" />
         <module name="Exceptionpra" />
       </profile>
